@@ -1,0 +1,55 @@
+PERINTAH AWAL UNTUK AI AGENT
+
+Baca dan pahami dokumentasi project ini sebelum melakukan pekerjaan apa pun.
+
+Urutan baca wajib:
+
+1. AGENTS.md
+2. README.md
+3. docs/01-prd.md
+4. docs/02-business-rules.md
+5. docs/03-roles-access.md
+6. docs/04-workflow.md
+7. docs/05-database.md
+8. docs/06-topsis.md
+9. docs/07-ui-design-system.md
+10. docs/08-documents-and-letters.md
+11. docs/09-security.md
+12. docs/10-structure-ci4.md
+13. docs/11-progress.md
+14. docs/12-pre-development-checklist.md
+
+Aturan sebelum coding:
+
+1. Jangan coding fitur aplikasi dulu.
+2. Jangan membuat controller, model, migration, view, service, atau fitur baru.
+3. Jangan mengubah alur utama tanpa alasan kuat.
+4. Jangan menambah role baru.
+5. Jangan membuat mahasiswa bisa lompat tahap workflow.
+6. Jangan menjadikan TOPSIS sebagai keputusan otomatis.
+7. Jangan mewajibkan instansi mandiri punya akun.
+8. Jangan membuat surat rekomendasi/pengantar terlalu panjang.
+
+Setelah semua dokumentasi dibaca, jawab dengan ringkasan singkat berisi:
+
+1. tujuan project;
+2. role final;
+3. alur utama dari daftar/login sampai arsip;
+4. aturan workflow lock mahasiswa;
+5. aturan TOPSIS;
+6. aturan dokumen dan surat;
+7. struktur database inti;
+8. aturan security dan audit log;
+9. batasan MVP yang tidak boleh dilewati;
+10. catatan risiko atau bagian yang perlu hati-hati saat development.
+
+Jika ada instruksi yang bertentangan, gunakan prioritas:
+
+1. AGENTS.md
+2. docs/02-business-rules.md
+3. docs/04-workflow.md
+4. docs/05-database.md
+5. docs/09-security.md
+6. dokumen lain sesuai topiknya
+
+Setelah merangkum, berhenti dan tunggu instruksi berikutnya.
